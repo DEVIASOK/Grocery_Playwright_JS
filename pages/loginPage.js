@@ -39,4 +39,4 @@ export class LoginPage {
         return await this.title.innerText();
     }
 }
-console.log('LoginPage file loaded');
+console.log('LoginPage file loaded');//print statement to confirm that the LoginPage file has been loaded
