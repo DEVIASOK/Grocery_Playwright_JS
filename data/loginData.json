@@ -1,0 +1,21 @@
+
+{
+  "invalidCredentials": {
+    "username": "ENTER_INVALID_USERNAME",
+    "password": "ENTER_INVALID_PASSWORD"
+  },
+  "invalidUsername": {
+    "username": "ENTER_INVALID_USERNAME",
+    "password": "admin"
+  },
+  "invalidPasswords": [
+    {
+      "username": "admin",
+      "password": "admin123"
+    },
+    {
+      "username": "admin",
+      "password": "adminpp90"
+    }
+  ]
+}
